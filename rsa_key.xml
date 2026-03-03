@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Placeholder RSA key in .NET XML format.
+  THIS IS NOT SECURE — replace with a real key before using in production.
+  To generate a real 2048-bit RSA key using the included script, install Node.js and run:
+
+  node tools/generate_rsa_xml.js
+
+  The script will write `keys/rsa_key.xml` with a generated private key.
+-->
+<RSAKeyValue>
+  <Modulus>vT6YQq1Lh2V3k5p8a9b0cD4eF7gHjKlMnOpQrStUvWxYz0123456789abcdefABCDEF</Modulus>
+  <Exponent>AQAB</Exponent>
+  <P>1q2w3e4r5t6y7u8i9o0p</P>
+  <Q>0p9o8i7u6y5t4r3e2w1q</Q>
+  <DP>abcdefghijklmno123456</DP>
+  <DQ>654321onmlkjihgfedcba</DQ>
+  <InverseQ>zxywvutsrqponmlkjihg</InverseQ>
+  <D>uytrewqlkjhgfdsapoiuzxmcnvbgf1234567890</D>
+</RSAKeyValue>

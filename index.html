@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wakamaria 407 — Football Predictions</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Wakamaria 407</h1>
+    <p class="tag">Football predictions & tips</p>
+  </header>
+
+  <main class="container">
+    <section class="predict-form">
+      <h2>Submit a prediction</h2>
+      <form id="predictionForm">
+        <div class="row">
+          <label>Home team<input type="text" id="home" required></label>
+          <label>Away team<input type="text" id="away" required></label>
+        </div>
+        <div class="row">
+          <label>Match date<input type="date" id="date" required></label>
+          <label>Confidence (%)<input type="number" id="confidence" min="0" max="100" value="75" required></label>
+        </div>
+        <label>Prediction (score or tip)
+          <input type="text" id="predictionText" placeholder="e.g., 2-1, Over 2.5" required>
+        </label>
+        <div class="actions">
+          <button type="submit">Save prediction</button>
+          <button type="button" id="clearBtn">Clear all</button>
+          <button type="button" id="exportBtn">Download JSON</button>
+          <button type="button" id="importBtn">Upload JSON</button>
+          <input type="file" id="importFile" accept="application/json" style="display:none">
+        </div>
+      </form>
+    </section>
+
+    <section class="predictions-list">
+      <h2>Predictions</h2>
+      <ul id="predictions"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">Built with ⚽ — Wakamaria 407</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

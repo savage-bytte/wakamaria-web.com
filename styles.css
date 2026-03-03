@@ -1,0 +1,23 @@
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial,sans-serif}
+.root{ }
+:root{--accent:#1aa249;--muted:#666}
+body{margin:0;background:#f2fff5;color:#07130b}
+.site-header{background:linear-gradient(90deg,#0b6efd,#1aa249);color:#fff;padding:28px 16px;text-align:center}
+.site-header h1{margin:0;font-size:28px}
+.site-header .tag{opacity:.9;margin-top:6px}
+.container{max-width:960px;margin:28px auto;padding:0 16px;display:grid;grid-template-columns:1fr 360px;gap:24px}
+.predict-form, .predictions-list{background:#fff;border-radius:8px;padding:16px;box-shadow:0 6px 18px rgba(15,20,30,.06)}
+.predict-form h2,.predictions-list h2{margin-top:0}
+.row{display:flex;gap:12px}
+label{display:block;margin-bottom:10px;font-size:14px}
+input[type=text],input[type=date],input[type=number]{width:100%;padding:8px 10px;border:1px solid #e2e6ef;border-radius:6px}
+.actions{display:flex;gap:10px}
+button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+button#clearBtn{background:#eaeff0;color:#111}
+button#exportBtn, button#importBtn{background:#fff;color:var(--accent);border:1px solid #dfece2}
+.predictions-list ul{list-style:none;padding:0;margin:0}
+.prediction-item{padding:12px;border-bottom:1px solid #f0f2f6;display:flex;justify-content:space-between;gap:12px}
+.prediction-meta{color:var(--muted);font-size:13px}
+.empty{color:var(--muted);padding:12px}
+.site-footer{padding:14px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:880px){.container{grid-template-columns:1fr;}}
